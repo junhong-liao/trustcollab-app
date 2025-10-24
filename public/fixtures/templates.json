@@ -1,0 +1,46 @@
+[
+  {
+    "id": "frontend-eng",
+    "role": "Frontend Engineer",
+    "title": "Frontend Engineering Trial",
+    "description": "Evaluate React/TypeScript skills through component building, state management, and API integration",
+    "defaultDuration": 7,
+    "defaultCompensation": 500,
+    "defaultAssistLevel": "MEDIUM",
+    "suggestedTasks": ["task-1", "task-2", "task-5"],
+    "icon": "monitor"
+  },
+  {
+    "id": "backend-eng",
+    "role": "Backend Engineer",
+    "title": "Backend Engineering Trial",
+    "description": "Assess API design, database modeling, and system architecture skills",
+    "defaultDuration": 7,
+    "defaultCompensation": 500,
+    "defaultAssistLevel": "MEDIUM",
+    "suggestedTasks": ["task-3", "task-4", "task-6"],
+    "icon": "server"
+  },
+  {
+    "id": "product-manager",
+    "role": "Product Manager",
+    "title": "Product Management Trial",
+    "description": "Evaluate product strategy, user research, and roadmap planning abilities",
+    "defaultDuration": 5,
+    "defaultCompensation": 400,
+    "defaultAssistLevel": "LOW",
+    "suggestedTasks": ["task-7", "task-8"],
+    "icon": "bar-chart-3"
+  },
+  {
+    "id": "designer",
+    "role": "Product Designer",
+    "title": "Product Design Trial",
+    "description": "Test UI/UX design skills through wireframing, prototyping, and user flows",
+    "defaultDuration": 5,
+    "defaultCompensation": 400,
+    "defaultAssistLevel": "LOW",
+    "suggestedTasks": ["task-9", "task-10"],
+    "icon": "palette"
+  }
+]

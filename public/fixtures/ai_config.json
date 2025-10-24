@@ -1,0 +1,9 @@
+{
+  "model": "Claude Sonnet 4.5",
+  "version": "v1.2",
+  "tools": ["Code Completion", "Syntax Checking", "Documentation Lookup"],
+  "assistiveness": "medium",
+  "assistiveness_description": "AI nudges occasionally with suggestions",
+  "seeded_mistakes": "medium",
+  "seeded_mistakes_description": "Occasional suboptimal suggestions to test judgment"
+}

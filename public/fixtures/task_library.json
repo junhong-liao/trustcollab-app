@@ -1,0 +1,92 @@
+[
+  {
+    "id": "task-1",
+    "title": "Build responsive navigation component",
+    "brief": "Create a mobile-friendly navigation bar with dropdown menus, search functionality, and accessibility features",
+    "estHours": 4,
+    "order": 0,
+    "tags": ["frontend", "react", "ui"],
+    "checkpoints": ["Mobile menu works", "Search is functional", "ARIA labels added"]
+  },
+  {
+    "id": "task-2",
+    "title": "Implement user authentication flow",
+    "brief": "Build login, signup, and password reset pages with form validation and error handling",
+    "estHours": 6,
+    "order": 0,
+    "tags": ["frontend", "auth", "forms"],
+    "checkpoints": ["Login works", "Validation shows errors", "Password reset flow complete"]
+  },
+  {
+    "id": "task-3",
+    "title": "Design REST API for user management",
+    "brief": "Create endpoints for CRUD operations on users with proper authentication and authorization",
+    "estHours": 5,
+    "order": 0,
+    "tags": ["backend", "api", "auth"],
+    "checkpoints": ["All CRUD endpoints work", "Auth middleware added", "API documented"]
+  },
+  {
+    "id": "task-4",
+    "title": "Optimize database queries",
+    "brief": "Identify slow queries and add indexes, implement caching where appropriate",
+    "estHours": 4,
+    "order": 0,
+    "tags": ["backend", "database", "performance"],
+    "checkpoints": ["Slow queries identified", "Indexes added", "Query time improved"]
+  },
+  {
+    "id": "task-5",
+    "title": "Create data visualization dashboard",
+    "brief": "Build interactive charts and graphs using a charting library with real-time updates",
+    "estHours": 8,
+    "order": 0,
+    "tags": ["frontend", "charts", "data"],
+    "checkpoints": ["Charts render correctly", "Data updates in real-time", "Responsive on mobile"]
+  },
+  {
+    "id": "task-6",
+    "title": "Implement webhook system",
+    "brief": "Build a webhook delivery system with retry logic and failure handling",
+    "estHours": 6,
+    "order": 0,
+    "tags": ["backend", "webhooks", "async"],
+    "checkpoints": ["Webhooks deliver successfully", "Retry logic works", "Failures logged"]
+  },
+  {
+    "id": "task-7",
+    "title": "Conduct user research interviews",
+    "brief": "Interview 5 users about their pain points and synthesize findings into insights",
+    "estHours": 10,
+    "order": 0,
+    "tags": ["pm", "research", "users"],
+    "checkpoints": ["5 interviews completed", "Notes synthesized", "Insights documented"]
+  },
+  {
+    "id": "task-8",
+    "title": "Create product roadmap",
+    "brief": "Define quarterly goals, prioritize features, and create a visual roadmap",
+    "estHours": 6,
+    "order": 0,
+    "tags": ["pm", "strategy", "planning"],
+    "checkpoints": ["Goals defined", "Features prioritized", "Roadmap visualized"]
+  },
+  {
+    "id": "task-9",
+    "title": "Design onboarding flow",
+    "brief": "Create wireframes and high-fidelity mockups for a 3-step user onboarding experience",
+    "estHours": 8,
+    "order": 0,
+    "tags": ["design", "ux", "onboarding"],
+    "checkpoints": ["Wireframes complete", "High-fi mockups done", "Flow documented"]
+  },
+  {
+    "id": "task-10",
+    "title": "Build design system components",
+    "brief": "Create a component library with buttons, inputs, cards, and documentation",
+    "estHours": 12,
+    "order": 0,
+    "tags": ["design", "ui", "components"],
+    "checkpoints": ["Components built", "Variants documented", "Usage examples added"]
+  }
+]

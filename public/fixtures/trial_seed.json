@@ -1,0 +1,76 @@
+[
+  {
+    "id": "trial-1",
+    "name": "Senior Frontend Developer Trial",
+    "role": "Frontend Engineer",
+    "description": "This trial evaluates frontend development skills through real-world tasks including component building, state management, and API integration.",
+    "durationDays": 7,
+    "compensationUSD": 500,
+    "startDate": "2025-01-15",
+    "endDate": "2025-01-22",
+    "assistLevel": "MEDIUM",
+    "aiConfigId": "ai-config-1",
+    "status": "ACTIVE",
+    "version": 1,
+    "createdAt": "2025-01-10T10:00:00Z",
+    "updatedAt": "2025-01-15T09:00:00Z",
+    "tasks": [
+      {
+        "id": "task-1",
+        "title": "Build responsive navigation component",
+        "brief": "Create a mobile-friendly navigation bar with dropdown menus and search functionality",
+        "estHours": 4,
+        "order": 1,
+        "checkpoints": ["Mobile menu works", "Search is functional", "ARIA labels added"]
+      },
+      {
+        "id": "task-2",
+        "title": "Implement user authentication flow",
+        "brief": "Build login, signup, and password reset pages with form validation",
+        "estHours": 6,
+        "order": 2,
+        "checkpoints": ["Login works", "Validation shows errors", "Password reset flow complete"]
+      },
+      {
+        "id": "task-5",
+        "title": "Create data visualization dashboard",
+        "brief": "Build interactive charts and graphs using a charting library",
+        "estHours": 8,
+        "order": 3,
+        "checkpoints": ["Charts render correctly", "Data updates in real-time", "Responsive on mobile"]
+      }
+    ]
+  },
+  {
+    "id": "trial-2",
+    "name": "Product Manager Evaluation",
+    "role": "Product Manager",
+    "description": "Assess product thinking, user research, and roadmap planning skills.",
+    "durationDays": 5,
+    "compensationUSD": 400,
+    "assistLevel": "LOW",
+    "aiConfigId": "ai-config-2",
+    "status": "DRAFT",
+    "version": 1,
+    "createdAt": "2025-01-12T14:00:00Z",
+    "updatedAt": "2025-01-12T14:00:00Z",
+    "tasks": [
+      {
+        "id": "task-7",
+        "title": "Conduct user research interviews",
+        "brief": "Interview 5 users about their pain points and synthesize findings",
+        "estHours": 10,
+        "order": 1,
+        "checkpoints": ["5 interviews completed", "Notes synthesized", "Insights documented"]
+      },
+      {
+        "id": "task-8",
+        "title": "Create product roadmap",
+        "brief": "Define quarterly goals, prioritize features, and create a visual roadmap",
+        "estHours": 6,
+        "order": 2,
+        "checkpoints": ["Goals defined", "Features prioritized", "Roadmap visualized"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "cand-1",
+    "name": "Sarah Chen",
+    "email": "sarah@example.com",
+    "status": "IN_PROGRESS",
+    "progress": { "tasksCompleted": 2, "tasksTotal": 3 },
+    "lastActive": "2025-01-18T14:30:00Z",
+    "payoutUSD": 500,
+    "paidAt": null
+  },
+  {
+    "id": "cand-2",
+    "name": "Michael Rodriguez",
+    "email": "michael@example.com",
+    "status": "IN_PROGRESS",
+    "progress": { "tasksCompleted": 1, "tasksTotal": 3 },
+    "lastActive": "2025-01-18T09:15:00Z",
+    "payoutUSD": 500,
+    "paidAt": null
+  },
+  {
+    "id": "cand-3",
+    "name": "Emily Watson",
+    "email": "emily@example.com",
+    "status": "INVITED",
+    "progress": { "tasksCompleted": 0, "tasksTotal": 3 },
+    "payoutUSD": 500,
+    "paidAt": null
+  }
+]
